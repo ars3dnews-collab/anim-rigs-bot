@@ -1591,22 +1591,22 @@
   "cbf8b5b54a70478e",
   "3acae174d2453ae7",
   "1b736a959b2259b4",
-  "33645c9227bb5e83"
+  "33645c9227bb5e83",
+  "11f10fd68ece5056"
  ],
  "sources": [
-  "animation-buffet",
   "blendkit",
   "airtable",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 885,
- "archive_page": 1054,
- "buffet_index": 26200,
- "airtable_index": 12528,
+ "counter": 886,
+ "archive_page": 1056,
+ "buffet_index": 26250,
+ "airtable_index": 12552,
  "last_post_ts": 1795888714.055604,
  "image_hashes": [
-  "e9e46270c1bbcabb",
   "d9fbf18cc393994b",
   "af04e6ffac83ad4c",
   "a249a274af2e2a65",
@@ -2105,7 +2105,8 @@
   "9fd6eb0175f20dcd",
   "d5e9c1b905f24681",
   "2958815bdf659403",
-  "b6b314c8018aeac4"
+  "b6b314c8018aeac4",
+  "705170e5d58ebfa1"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2576,6 +2577,7 @@
   "magical deer rigged",
   "magician suit rigged low poly",
   "malcolm",
+  "male elf character semi realistic rigged auto pro",
   "male firefighter green rescue uniform",
   "male hiker outdoor camping gear",
   "male paramedic emergency uniform",
@@ -3337,6 +3339,7 @@
   "blenderkit.com/asset-gallery-detail/4c25fed6-a245-4797-9f22-4e8fd4d5bbe7",
   "blenderkit.com/asset-gallery-detail/4c453b6f-dc11-420b-b4cf-8f1aa1d1f66a",
   "blenderkit.com/asset-gallery-detail/4c550f2a-b459-4e15-850f-a7f71fbaea47",
+  "blenderkit.com/asset-gallery-detail/4d15df77-5a61-4958-805f-e5de8b348065",
   "blenderkit.com/asset-gallery-detail/4d19d7d1-47a3-43a3-b9c6-150c0681c966",
   "blenderkit.com/asset-gallery-detail/4d71b492-be49-4748-b159-6ec337aefa50",
   "blenderkit.com/asset-gallery-detail/4de760b6-4724-459f-9558-28b98a4bf4f6",
@@ -3868,6 +3871,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2712,
- "blendswap_page": 226
+ "blenderkit_index": 2724,
+ "blendswap_page": 227
 }
