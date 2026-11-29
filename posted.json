@@ -1597,22 +1597,22 @@
   "0304f678449bbcc8",
   "9c3cb07e52ff6b86",
   "dd56378a9c2c0fef",
-  "00d5003d1117cbfc"
+  "00d5003d1117cbfc",
+  "6d20a1d93ec71594"
  ],
  "sources": [
-  "airtable",
   "blendkit",
   "airtable",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 887,
+ "counter": 888,
  "archive_page": 1056,
  "buffet_index": 26250,
  "airtable_index": 12552,
  "last_post_ts": 1795924149.8670223,
  "image_hashes": [
-  "af04e6ffac83ad4c",
   "a249a274af2e2a65",
   "01542462a747b81e",
   "90258cf92f255acc",
@@ -2111,7 +2111,8 @@
   "2958815bdf659403",
   "b6b314c8018aeac4",
   "705170e5d58ebfa1",
-  "a63ae3bd8d0c0a9c"
+  "a63ae3bd8d0c0a9c",
+  "f57b3df92a3edc2f"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2653,6 +2654,7 @@
   "mushroom rigged game ready",
   "mutalisk",
   "mutant insectoid monster rigged",
+  "naga prince character semi realistic rigged auto pro",
   "nausica of the valley of the wind",
   "neka",
   "new cg software you may have missed 13 september 2026",
@@ -3335,6 +3337,7 @@
   "blenderkit.com/asset-gallery-detail/41fb5df2-e0f6-44e2-bb47-6bdf3a68b179",
   "blenderkit.com/asset-gallery-detail/4226b961-5487-43e4-8b06-c5c31166557c",
   "blenderkit.com/asset-gallery-detail/450e5240-9526-4e40-920a-e34b881c27e4",
+  "blenderkit.com/asset-gallery-detail/457cc2a5-29f7-4e8e-8bff-ec437bcb7092",
   "blenderkit.com/asset-gallery-detail/45d165f3-edea-40ed-8a9d-ce70b0ea28c5",
   "blenderkit.com/asset-gallery-detail/45e396b6-2b7d-4822-8cf9-cc77a162ed13",
   "blenderkit.com/asset-gallery-detail/474e48f0-08d7-4f51-8fad-dd873a09bfc4",
