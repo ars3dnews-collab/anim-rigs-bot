@@ -1598,22 +1598,22 @@
   "9c3cb07e52ff6b86",
   "dd56378a9c2c0fef",
   "00d5003d1117cbfc",
-  "6d20a1d93ec71594"
+  "6d20a1d93ec71594",
+  "485e73b1c599e8f7"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "blendkit",
   "airtable",
+  "blendkit",
   "blendkit"
  ],
- "counter": 888,
- "archive_page": 1056,
- "buffet_index": 26250,
- "airtable_index": 12552,
+ "counter": 889,
+ "archive_page": 1058,
+ "buffet_index": 26300,
+ "airtable_index": 12576,
  "last_post_ts": 1795924395.4694543,
  "image_hashes": [
-  "a249a274af2e2a65",
   "01542462a747b81e",
   "90258cf92f255acc",
   "6aec87227c766dd3",
@@ -2112,7 +2112,8 @@
   "b6b314c8018aeac4",
   "705170e5d58ebfa1",
   "a63ae3bd8d0c0a9c",
-  "f57b3df92a3edc2f"
+  "f57b3df92a3edc2f",
+  "8bde1d341a64110f"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2804,6 +2805,7 @@
   "space demon",
   "spaceballs",
   "special assassin rigged animated",
+  "special sniper soldier rigged game ready",
   "spectacular spider man rigged",
   "spider",
   "spider animated",
@@ -3475,6 +3477,7 @@
   "blenderkit.com/asset-gallery-detail/b9b43280-1bba-45a8-9927-d391e826fd11",
   "blenderkit.com/asset-gallery-detail/b9b75059-abbf-491a-b3c3-f4d264982da4",
   "blenderkit.com/asset-gallery-detail/b9d48bc2-227d-4231-bc30-71ba007dca5f",
+  "blenderkit.com/asset-gallery-detail/bab061a6-ed60-4c1d-9465-d501700264b7",
   "blenderkit.com/asset-gallery-detail/bad68e31-f015-432a-946b-510ec6940f24",
   "blenderkit.com/asset-gallery-detail/bc6bc678-a260-49e3-82d8-1924a3b531d9",
   "blenderkit.com/asset-gallery-detail/bc6c80cd-d5c5-41e1-adc0-01689fbe263d",
@@ -3881,6 +3884,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2724,
- "blendswap_page": 227
+ "blenderkit_index": 2736,
+ "blendswap_page": 228
 }
