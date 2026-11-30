@@ -1603,22 +1603,22 @@
   "107a1d618b940afa",
   "363ab401adae00cd",
   "f11501f6ad81723d",
-  "15c1b2e7fcdcb4cf"
+  "15c1b2e7fcdcb4cf",
+  "4f9b219e74a8e52a"
  ],
  "sources": [
   "blendkit",
   "blendkit",
   "blendkit",
-  "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 893,
+ "counter": 894,
  "archive_page": 1060,
  "buffet_index": 26350,
  "airtable_index": 12600,
  "last_post_ts": 1796040184.0710044,
  "image_hashes": [
-  "7fadd60d2b9762bf",
   "1ea92a3d59862ad8",
   "cf0cd73baeacf51b",
   "8cb9ab5f1947d008",
@@ -2117,7 +2117,8 @@
   "41b7f72f5ea38b4a",
   "7ffa69d29a0982bd",
   "19315c62da2e6c61",
-  "a21fa1a688ed3337"
+  "a21fa1a688ed3337",
+  "3ed7b0ae611fda43"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2615,6 +2616,7 @@
   "mechcatrig",
   "medical responder in green polo",
   "medieval archer ranger",
+  "medieval warrior",
   "meerkat",
   "mega man",
   "megabot",
@@ -3510,6 +3512,7 @@
   "blenderkit.com/asset-gallery-detail/ca772681-486e-424c-958c-4ec7b57b2cdf",
   "blenderkit.com/asset-gallery-detail/cbb1efed-6f2d-4aa2-ae3e-871e005b17a1",
   "blenderkit.com/asset-gallery-detail/cc291a16-ae6d-4e4a-a53c-0bbec81ab665",
+  "blenderkit.com/asset-gallery-detail/cd0a9dc3-93aa-477e-a554-73e6ec2ba160",
   "blenderkit.com/asset-gallery-detail/cd8d2751-cdfc-4401-be87-ec1f29bf3f7c",
   "blenderkit.com/asset-gallery-detail/cd940137-f8d9-4cc6-ae1c-9ba166d5aa58",
   "blenderkit.com/asset-gallery-detail/ceb68666-527c-4cac-ae03-1eaf71188bd8",
