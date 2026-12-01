@@ -1606,22 +1606,22 @@
   "15c1b2e7fcdcb4cf",
   "4f9b219e74a8e52a",
   "03ad70018f49828b",
-  "abeb02a6df9db35a"
+  "abeb02a6df9db35a",
+  "b816b392fdcadf30"
  ],
  "sources": [
-  "blendkit",
   "airtable",
+  "blendkit",
   "blendkit",
   "blendkit",
   "blendkit"
  ],
- "counter": 896,
+ "counter": 897,
  "archive_page": 1062,
  "buffet_index": 26400,
  "airtable_index": 12624,
  "last_post_ts": 1796147080.6182919,
  "image_hashes": [
-  "8cb9ab5f1947d008",
   "5f53ed8945245876",
   "7eb53f978f4ab760",
   "079b1e9c826a5d2f",
@@ -2120,7 +2120,8 @@
   "a21fa1a688ed3337",
   "3ed7b0ae611fda43",
   "bd4d48ad9f85a504",
-  "5f4610d46f7c2cdd"
+  "5f4610d46f7c2cdd",
+  "d1cf236afe42ece8"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2740,6 +2741,7 @@
   "rick character animated",
   "rigged anime female base mesh",
   "rigged caucasian female character",
+  "rigged game ready samuraired",
   "rigged mediterranean fish llampuga male",
   "rigged props",
   "rigged robot",
@@ -3455,6 +3457,7 @@
   "blenderkit.com/asset-gallery-detail/8f473ca5-ac96-457b-80bd-730ad9afb42f",
   "blenderkit.com/asset-gallery-detail/90647421-f297-43d7-8afa-1b617885ca8f",
   "blenderkit.com/asset-gallery-detail/91e1620f-2a3a-4460-87a0-ca28da81c1a4",
+  "blenderkit.com/asset-gallery-detail/91ea4985-d853-4584-a9a6-0a800427112a",
   "blenderkit.com/asset-gallery-detail/93077106-5e79-4466-a0d3-91aa816bd8a2",
   "blenderkit.com/asset-gallery-detail/942c3be4-c564-4202-abbc-105e00e5c37a",
   "blenderkit.com/asset-gallery-detail/945c2575-24f5-4492-aae7-bdebef40fcf6",
