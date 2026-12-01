@@ -1605,22 +1605,22 @@
   "f11501f6ad81723d",
   "15c1b2e7fcdcb4cf",
   "4f9b219e74a8e52a",
-  "03ad70018f49828b"
+  "03ad70018f49828b",
+  "abeb02a6df9db35a"
  ],
  "sources": [
   "blendkit",
-  "blendkit",
   "airtable",
+  "blendkit",
   "blendkit",
   "blendkit"
  ],
- "counter": 895,
+ "counter": 896,
  "archive_page": 1062,
  "buffet_index": 26400,
  "airtable_index": 12624,
  "last_post_ts": 1796146832.9919689,
  "image_hashes": [
-  "cf0cd73baeacf51b",
   "8cb9ab5f1947d008",
   "5f53ed8945245876",
   "7eb53f978f4ab760",
@@ -2119,7 +2119,8 @@
   "19315c62da2e6c61",
   "a21fa1a688ed3337",
   "3ed7b0ae611fda43",
-  "bd4d48ad9f85a504"
+  "bd4d48ad9f85a504",
+  "5f4610d46f7c2cdd"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2942,6 +2943,7 @@
   "troll",
   "tuna",
   "two balls",
+  "two headed armored ogre warrior",
   "two headed mage ogre",
   "two legs 18",
   "tyler",
@@ -3352,6 +3354,7 @@
   "blenderkit.com/asset-gallery-detail/40198ae2-279a-40ce-b1bd-d994c9224998",
   "blenderkit.com/asset-gallery-detail/41fb5df2-e0f6-44e2-bb47-6bdf3a68b179",
   "blenderkit.com/asset-gallery-detail/4226b961-5487-43e4-8b06-c5c31166557c",
+  "blenderkit.com/asset-gallery-detail/4367847b-2b83-44e6-980e-3e4b27a7fef6",
   "blenderkit.com/asset-gallery-detail/450e5240-9526-4e40-920a-e34b881c27e4",
   "blenderkit.com/asset-gallery-detail/457cc2a5-29f7-4e8e-8bff-ec437bcb7092",
   "blenderkit.com/asset-gallery-detail/45d165f3-edea-40ed-8a9d-ce70b0ea28c5",
