@@ -1610,22 +1610,22 @@
   "b816b392fdcadf30",
   "5afcb8c0bb23bcc7",
   "9c7e6013483cff0c",
-  "cb04bc12bace0750"
+  "cb04bc12bace0750",
+  "44e19f7270f4893b"
  ],
  "sources": [
   "blendkit",
   "blendkit",
   "blendkit",
-  "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 899,
+ "counter": 900,
  "archive_page": 1064,
  "buffet_index": 26450,
  "airtable_index": 12648,
  "last_post_ts": 1796222608.2170274,
  "image_hashes": [
-  "079b1e9c826a5d2f",
   "4567fa2893c3c239",
   "fc8193e8bd310228",
   "d3a1ffba5da8364f",
@@ -2124,7 +2124,8 @@
   "5f4610d46f7c2cdd",
   "d1cf236afe42ece8",
   "43a08d5de63eb314",
-  "2fed7444f257b24d"
+  "2fed7444f257b24d",
+  "a0e405c6a8e90509"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2975,6 +2976,7 @@
   "victorian gentleman character",
   "viewport vfx pack",
   "viking",
+  "viking rigged",
   "vincent v1",
   "vittorio",
   "vixen",
@@ -3445,6 +3447,7 @@
   "blenderkit.com/asset-gallery-detail/84c34f99-9bc9-4c70-9053-cfe6540939cf",
   "blenderkit.com/asset-gallery-detail/854c6797-1caa-47ed-ab2e-55ff7ff6052d",
   "blenderkit.com/asset-gallery-detail/854e00b7-c9d4-4611-86af-1b3ac9aade51",
+  "blenderkit.com/asset-gallery-detail/85daffee-d05e-4320-a135-5ed686109bde",
   "blenderkit.com/asset-gallery-detail/87b4af0c-b3a2-4ce0-a038-eebed6253a24",
   "blenderkit.com/asset-gallery-detail/87ca916e-11af-4d8e-aedf-85040e9cdfb5",
   "blenderkit.com/asset-gallery-detail/88004388-a6b1-4818-9663-799bcd1193b7",
