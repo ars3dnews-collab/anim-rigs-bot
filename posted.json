@@ -1607,22 +1607,22 @@
   "4f9b219e74a8e52a",
   "03ad70018f49828b",
   "abeb02a6df9db35a",
-  "b816b392fdcadf30"
+  "b816b392fdcadf30",
+  "5afcb8c0bb23bcc7"
  ],
  "sources": [
-  "airtable",
+  "blendkit",
   "blendkit",
   "blendkit",
   "blendkit",
   "blendkit"
  ],
- "counter": 897,
- "archive_page": 1062,
- "buffet_index": 26400,
- "airtable_index": 12624,
+ "counter": 898,
+ "archive_page": 1064,
+ "buffet_index": 26450,
+ "airtable_index": 12648,
  "last_post_ts": 1796147327.5335038,
  "image_hashes": [
-  "5f53ed8945245876",
   "7eb53f978f4ab760",
   "079b1e9c826a5d2f",
   "4567fa2893c3c239",
@@ -2121,7 +2121,8 @@
   "3ed7b0ae611fda43",
   "bd4d48ad9f85a504",
   "5f4610d46f7c2cdd",
-  "d1cf236afe42ece8"
+  "d1cf236afe42ece8",
+  "43a08d5de63eb314"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2455,6 +2456,7 @@
   "green robot",
   "greeny anime elf stylized character",
   "grey matter gary",
+  "griffin rigged",
   "groggy",
   "guardian",
   "gundam rx 78 2",
@@ -3395,6 +3397,7 @@
   "blenderkit.com/asset-gallery-detail/6119cbdf-62bc-4a12-ae36-7a7de08145da",
   "blenderkit.com/asset-gallery-detail/61ec8d61-7a4e-428d-b876-577ebe1dac63",
   "blenderkit.com/asset-gallery-detail/62476543-3e20-4c62-84bb-7efdbfb924d0",
+  "blenderkit.com/asset-gallery-detail/629a16b8-0b74-45fb-ad4c-5d3a65b8a7f2",
   "blenderkit.com/asset-gallery-detail/62ee636a-5f64-4074-9da4-b56d3fe20f84",
   "blenderkit.com/asset-gallery-detail/631806d4-242c-4c74-8ece-61aad021e639",
   "blenderkit.com/asset-gallery-detail/6381f63a-455a-42a2-bbba-54b121ef2fec",
@@ -3908,6 +3911,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2760,
- "blendswap_page": 230
+ "blenderkit_index": 2772,
+ "blendswap_page": 231
 }
