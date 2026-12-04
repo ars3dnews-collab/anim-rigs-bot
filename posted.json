@@ -1617,22 +1617,22 @@
   "397cae7689fa4e25",
   "9212eb1bb32bee60",
   "20c755653f7e9d88",
-  "026a85c0c73e58c0"
+  "026a85c0c73e58c0",
+  "3b6440c710ee1251"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "blendkit",
   "animation-buffet",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 906,
- "archive_page": 1068,
- "buffet_index": 26550,
- "airtable_index": 12696,
+ "counter": 907,
+ "archive_page": 1070,
+ "buffet_index": 26600,
+ "airtable_index": 12720,
  "last_post_ts": 1796375599.9707823,
  "image_hashes": [
-  "a0d00a1e82103c61",
   "65517dd16bd4c3b4",
   "73f2befb765254ae",
   "97b07e9de0bc3482",
@@ -2131,7 +2131,8 @@
   "1a6b1016d6f3d1fb",
   "6818475e1a10eaee",
   "6796e6e53749099e",
-  "07e58d6fbcf822be"
+  "07e58d6fbcf822be",
+  "170347ced7d9dae8"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2243,6 +2244,7 @@
   "boxy butterfly",
   "boxy grasshopper",
   "boxy t rex",
+  "boxy tiger",
   "boxy walker",
   "brachiosaurus",
   "brady",
@@ -3669,6 +3671,7 @@
   "gumroad.com/l/atpn",
   "gumroad.com/l/azghj",
   "gumroad.com/l/bkbce",
+  "gumroad.com/l/boxysaber",
   "gumroad.com/l/brachiosaurus",
   "gumroad.com/l/bxpec",
   "gumroad.com/l/cfllu",
@@ -3936,6 +3939,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2796,
- "blendswap_page": 233
+ "blenderkit_index": 2808,
+ "blendswap_page": 234
 }
