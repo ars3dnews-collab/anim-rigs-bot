@@ -1619,22 +1619,22 @@
   "20c755653f7e9d88",
   "026a85c0c73e58c0",
   "3b6440c710ee1251",
-  "0f4dc4b0014bea19"
+  "0f4dc4b0014bea19",
+  "fa424eaa3be18ac9"
  ],
  "sources": [
-  "blendkit",
   "animation-buffet",
   "blendkit",
   "airtable",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 908,
+ "counter": 909,
  "archive_page": 1070,
  "buffet_index": 26600,
  "airtable_index": 12720,
  "last_post_ts": 1796407139.537633,
  "image_hashes": [
-  "73f2befb765254ae",
   "97b07e9de0bc3482",
   "07a6ec55df2f87fc",
   "e2c555d95ca337a6",
@@ -2133,7 +2133,8 @@
   "6796e6e53749099e",
   "07e58d6fbcf822be",
   "170347ced7d9dae8",
-  "a782719f683a5915"
+  "a782719f683a5915",
+  "1b616b1793c16042"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2840,6 +2841,7 @@
   "special assassin rigged animated",
   "special sniper soldier rigged game ready",
   "spectacular spider man rigged",
+  "sphynx cat",
   "spider",
   "spider animated",
   "spider bot",
@@ -3677,6 +3679,7 @@
   "gumroad.com/l/boxysaber",
   "gumroad.com/l/brachiosaurus",
   "gumroad.com/l/bxpec",
+  "gumroad.com/l/catrig",
   "gumroad.com/l/cfllu",
   "gumroad.com/l/chamrig",
   "gumroad.com/l/chuie",
