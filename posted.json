@@ -1614,22 +1614,22 @@
   "44e19f7270f4893b",
   "a552d7ed3584e244",
   "09c5ba6a3dacf6ef",
-  "397cae7689fa4e25"
+  "397cae7689fa4e25",
+  "9212eb1bb32bee60"
  ],
  "sources": [
-  "airtable",
   "blendkit",
   "airtable",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 903,
- "archive_page": 1066,
- "buffet_index": 26500,
- "airtable_index": 12672,
+ "counter": 904,
+ "archive_page": 1068,
+ "buffet_index": 26550,
+ "airtable_index": 12696,
  "last_post_ts": 1796317291.5439298,
  "image_hashes": [
-  "d05b27d86eae5caa",
   "e97c647fc35e6c11",
   "617991e16049347d",
   "a0d00a1e82103c61",
@@ -2128,7 +2128,8 @@
   "a0e405c6a8e90509",
   "43bb7df5e8f49637",
   "5909f9d2e1435486",
-  "1a6b1016d6f3d1fb"
+  "1a6b1016d6f3d1fb",
+  "6818475e1a10eaee"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2318,6 +2319,7 @@
   "companionx",
   "conan",
   "cozy stylized girl in orange sweater",
+  "creepy laughter rigged",
   "cricket",
   "critter evolved studio",
   "critter studio",
@@ -3504,6 +3506,7 @@
   "blenderkit.com/asset-gallery-detail/b05c85af-2099-4048-94cb-58113eb076fd",
   "blenderkit.com/asset-gallery-detail/b0c27347-47dc-4104-8b83-1e300ecb8450",
   "blenderkit.com/asset-gallery-detail/b24d25d7-fced-462c-897c-15d227b51f78",
+  "blenderkit.com/asset-gallery-detail/b276b0fe-59fd-4a64-8d13-c95d1c811134",
   "blenderkit.com/asset-gallery-detail/b29ded0d-6743-4361-84f9-bedd8f3ccd82",
   "blenderkit.com/asset-gallery-detail/b3a50822-cd4a-4e0b-841c-a948c289011c",
   "blenderkit.com/asset-gallery-detail/b55daa48-0341-4a54-85ef-7b6a0cee6041",
@@ -3927,6 +3930,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2784,
- "blendswap_page": 232
+ "blenderkit_index": 2796,
+ "blendswap_page": 233
 }
