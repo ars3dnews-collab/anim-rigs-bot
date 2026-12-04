@@ -1618,22 +1618,22 @@
   "9212eb1bb32bee60",
   "20c755653f7e9d88",
   "026a85c0c73e58c0",
-  "3b6440c710ee1251"
+  "3b6440c710ee1251",
+  "0f4dc4b0014bea19"
  ],
  "sources": [
-  "airtable",
   "blendkit",
   "animation-buffet",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 907,
+ "counter": 908,
  "archive_page": 1070,
  "buffet_index": 26600,
  "airtable_index": 12720,
  "last_post_ts": 1796406894.3294613,
  "image_hashes": [
-  "65517dd16bd4c3b4",
   "73f2befb765254ae",
   "97b07e9de0bc3482",
   "07a6ec55df2f87fc",
@@ -2132,7 +2132,8 @@
   "6818475e1a10eaee",
   "6796e6e53749099e",
   "07e58d6fbcf822be",
-  "170347ced7d9dae8"
+  "170347ced7d9dae8",
+  "a782719f683a5915"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2459,6 +2460,7 @@
   "gmc van",
   "gnome wow",
   "goat animated",
+  "goat lowpoly",
   "goblin",
   "goblin warrior rigged animated",
   "godzilla",
@@ -3399,6 +3401,7 @@
   "blenderkit.com/asset-gallery-detail/4f519910-fa92-4cce-bc64-93c28c681ecb",
   "blenderkit.com/asset-gallery-detail/4f56f596-28ae-4899-a4c8-afadad1324b7",
   "blenderkit.com/asset-gallery-detail/4f96e269-474c-44b1-9d27-b67f14aa5895",
+  "blenderkit.com/asset-gallery-detail/52479c28-6e7a-41b6-88a5-64e7c1de5ef6",
   "blenderkit.com/asset-gallery-detail/52f05328-1698-4a2b-894c-74efb0800e76",
   "blenderkit.com/asset-gallery-detail/52fe8cd5-81db-4f30-9348-b885b43e4c96",
   "blenderkit.com/asset-gallery-detail/5337e2a4-1f83-4965-82a9-a90674d1ddc5",
