@@ -1623,22 +1623,22 @@
   "fa424eaa3be18ac9",
   "131e4720b1590bba",
   "cb311b44c3905e7e",
-  "30e61cdb2dabc72f"
+  "30e61cdb2dabc72f",
+  "06b33e0799946e4f"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "blendkit",
   "animation-buffet",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 912,
- "archive_page": 1072,
- "buffet_index": 26650,
- "airtable_index": 12744,
+ "counter": 913,
+ "archive_page": 1074,
+ "buffet_index": 26700,
+ "airtable_index": 12768,
  "last_post_ts": 1796458812.1676595,
  "image_hashes": [
-  "6fbd7df2b5fba1ce",
   "1f4e77a3add7b5e0",
   "5c0fe1e05ec099c4",
   "433fa956aec5b084",
@@ -2137,7 +2137,8 @@
   "1b616b1793c16042",
   "fdd843faa0e04611",
   "7c5bf394e0842427",
-  "e85dda8fe01f6c7e"
+  "e85dda8fe01f6c7e",
+  "a0bbf1a344825dd9"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2740,6 +2741,7 @@
   "rain studio",
   "rain v3",
   "rancor",
+  "raphael cancellier",
   "raptor",
   "ray",
   "rayfish animated",
@@ -3887,6 +3889,7 @@
   "ramonarango.gumroad.com/l/mireukrig",
   "ramonarango.gumroad.com/l/modjadjirig",
   "ramonarango.gumroad.com/l/mukururig",
+  "raphaelcan.gumroad.com/l/bouli",
   "rig-it.net/product/robot-rbt10",
   "rigsnthings.gumroad.com/l/bqbdn",
   "rigsnthings.gumroad.com/l/buutpz",
@@ -3954,6 +3957,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2820,
- "blendswap_page": 235
+ "blenderkit_index": 2832,
+ "blendswap_page": 236
 }
