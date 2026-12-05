@@ -1620,22 +1620,22 @@
   "026a85c0c73e58c0",
   "3b6440c710ee1251",
   "0f4dc4b0014bea19",
-  "fa424eaa3be18ac9"
+  "fa424eaa3be18ac9",
+  "131e4720b1590bba"
  ],
  "sources": [
-  "animation-buffet",
   "blendkit",
   "airtable",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 909,
- "archive_page": 1070,
- "buffet_index": 26600,
- "airtable_index": 12720,
+ "counter": 910,
+ "archive_page": 1072,
+ "buffet_index": 26650,
+ "airtable_index": 12744,
  "last_post_ts": 1796407390.9744081,
  "image_hashes": [
-  "97b07e9de0bc3482",
   "07a6ec55df2f87fc",
   "e2c555d95ca337a6",
   "6fbd7df2b5fba1ce",
@@ -2134,7 +2134,8 @@
   "07e58d6fbcf822be",
   "170347ced7d9dae8",
   "a782719f683a5915",
-  "1b616b1793c16042"
+  "1b616b1793c16042",
+  "fdd843faa0e04611"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2826,6 +2827,7 @@
   "skateboard",
   "skele",
   "skeleton",
+  "skeleton lowpoly",
   "skeleton mage rigged game ready",
   "skeleton undead",
   "skull bearer morvath rigged animated",
@@ -3331,6 +3333,7 @@
   "blenderkit.com/asset-gallery-detail/17baf7eb-5c04-43ce-b0d4-facf26371f7d",
   "blenderkit.com/asset-gallery-detail/188b66af-50fa-47d7-8341-fc6446a088eb",
   "blenderkit.com/asset-gallery-detail/1a31ec22-5acc-4395-92c6-d62dcc1921d0",
+  "blenderkit.com/asset-gallery-detail/1c21c1ec-ee2c-433b-adad-67e271b3d821",
   "blenderkit.com/asset-gallery-detail/1fa4cc66-cbd0-4861-92d7-1b7a82052223",
   "blenderkit.com/asset-gallery-detail/2139b495-623c-43ec-b49f-8d9ae4b7e090",
   "blenderkit.com/asset-gallery-detail/213b303e-e6e6-4c44-80bf-a7294ba339a0",
@@ -3945,6 +3948,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2808,
- "blendswap_page": 234
+ "blenderkit_index": 2820,
+ "blendswap_page": 235
 }
