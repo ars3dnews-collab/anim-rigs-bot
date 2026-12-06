@@ -1626,22 +1626,22 @@
   "30e61cdb2dabc72f",
   "06b33e0799946e4f",
   "be4104320ee4fecf",
-  "908688b3beb40836"
+  "908688b3beb40836",
+  "2d85d08a9aabf77e"
  ],
  "sources": [
-  "animation-buffet",
   "blendkit",
   "airtable",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 915,
- "archive_page": 1074,
- "buffet_index": 26700,
- "airtable_index": 12768,
+ "counter": 916,
+ "archive_page": 1076,
+ "buffet_index": 26750,
+ "airtable_index": 12792,
  "last_post_ts": 1796491071.3663895,
  "image_hashes": [
-  "433fa956aec5b084",
   "009afc9b64338866",
   "e47826ec3c21f7db",
   "397c8866b2005e8e",
@@ -2140,7 +2140,8 @@
   "e85dda8fe01f6c7e",
   "a0bbf1a344825dd9",
   "87c54666644b139b",
-  "e53afcefa92e275d"
+  "e53afcefa92e275d",
+  "22c14f40855f17cc"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2890,6 +2891,7 @@
   "striped satin midi skirt female outfit",
   "student henrietta",
   "stylish woman",
+  "stylized baby toddler girl",
   "stylized boy game",
   "stylized boy with attitude",
   "stylized butterfly rigged",
@@ -3488,6 +3490,7 @@
   "blenderkit.com/asset-gallery-detail/87b4af0c-b3a2-4ce0-a038-eebed6253a24",
   "blenderkit.com/asset-gallery-detail/87ca916e-11af-4d8e-aedf-85040e9cdfb5",
   "blenderkit.com/asset-gallery-detail/88004388-a6b1-4818-9663-799bcd1193b7",
+  "blenderkit.com/asset-gallery-detail/884cd167-5f7e-49ba-aeb3-78216e85a119",
   "blenderkit.com/asset-gallery-detail/88d82421-e4e3-496f-b44d-57b39768487c",
   "blenderkit.com/asset-gallery-detail/88daf67a-8e69-4630-a521-3934c0592598",
   "blenderkit.com/asset-gallery-detail/8908e8ca-832c-46ad-8a8b-b5d7b924cacc",
@@ -3963,6 +3966,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2832,
- "blendswap_page": 236
+ "blenderkit_index": 2844,
+ "blendswap_page": 237
 }
