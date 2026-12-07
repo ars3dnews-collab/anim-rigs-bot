@@ -1634,7 +1634,8 @@
   "64fb4f67199be9b5",
   "57899af99a98550e",
   "6e0bf5baddfc5b84",
-  "e7e8855cff587074"
+  "e7e8855cff587074",
+  "d67b8417f8e75b7f"
  ],
  "sources": [
   "blendkit",
@@ -1643,13 +1644,12 @@
   "blendkit",
   "blendkit"
  ],
- "counter": 921,
- "archive_page": 1078,
- "buffet_index": 26800,
- "airtable_index": 12816,
+ "counter": 922,
+ "archive_page": 1080,
+ "buffet_index": 26850,
+ "airtable_index": 12840,
  "last_post_ts": 1796561859.4151652,
  "image_hashes": [
-  "aea5e87929ee0a31",
   "944381a1c77d4418",
   "aa855e0bc2ba6056",
   "56c46fd48af0f3a2",
@@ -2148,7 +2148,8 @@
   "92658a6985eaf738",
   "ad4792195b28044b",
   "ee5bb7eade337223",
-  "5e338caca0a28266"
+  "5e338caca0a28266",
+  "eeb959cb57dd72b9"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2537,6 +2538,7 @@
   "hyena",
   "ianna iceskater",
   "icarus",
+  "indian warrior",
   "insect creature",
   "irex",
   "iron beetle",
@@ -3429,6 +3431,7 @@
   "blenderkit.com/asset-gallery-detail/4d15df77-5a61-4958-805f-e5de8b348065",
   "blenderkit.com/asset-gallery-detail/4d19d7d1-47a3-43a3-b9c6-150c0681c966",
   "blenderkit.com/asset-gallery-detail/4d71b492-be49-4748-b159-6ec337aefa50",
+  "blenderkit.com/asset-gallery-detail/4d904cfb-6138-4066-849b-2b17b9a35d19",
   "blenderkit.com/asset-gallery-detail/4de760b6-4724-459f-9558-28b98a4bf4f6",
   "blenderkit.com/asset-gallery-detail/4f172e65-f82e-4ca3-93a4-7bbdc0e11aae",
   "blenderkit.com/asset-gallery-detail/4f519910-fa92-4cce-bc64-93c28c681ecb",
@@ -3983,6 +3986,6 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2856,
- "blendswap_page": 238
+ "blenderkit_index": 2868,
+ "blendswap_page": 239
 }
