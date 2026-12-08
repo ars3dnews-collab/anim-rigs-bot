@@ -62,6 +62,7 @@ def load_state():
         data.setdefault("image_hashes", [])
         data.setdefault("blenderkit_index", 0)
         data.setdefault("blendswap_page", 0)
+        data.setdefault("no_image", {})
         return data
     except Exception as e:
         log("posted.json не читается ({}), начинаю с чистого списка".format(e))
@@ -159,19 +160,36 @@ def out_of_time():
     return _DEADLINE[0] is not None and time.time() > _DEADLINE[0]
 
 
-def get(url, **kw):
-    if out_of_time():
-        return None
-    try:
-        r = requests.get(url, headers={"User-Agent": UA},
-                         timeout=config.HTTP_TIMEOUT, **kw)
-        if r.status_code != 200:
-            log("  ! {} -> HTTP {}".format(url[:70], r.status_code))
+def get(url, tries=None, timeout=None, **kw):
+    """Страница по адресу. Временные отказы не считаются приговором.
+
+    Сайты вроде animationbuffet отвечают 429 («слишком часто»), а
+    Airtable иногда просто не успевает отдать страницу. Раньше первый
+    же такой ответ означал «источника нет», и бот оставался без
+    кандидатов. Теперь на временный отказ он делает ещё пару попыток
+    с паузой.
+    """
+    tries = int(tries or getattr(config, "HTTP_TRIES", 3))
+    timeout = timeout or config.HTTP_TIMEOUT
+    last = ""
+    for attempt in range(1, tries + 1):
+        if out_of_time():
             return None
-        return r.text
-    except Exception as e:
-        log("  ! {} -> {}".format(url[:70], e))
-        return None
+        try:
+            r = requests.get(url, headers={"User-Agent": UA},
+                             timeout=timeout, **kw)
+            if r.status_code == 200:
+                return r.text
+            last = "HTTP {}".format(r.status_code)
+            # 429 — попросили подождать; 5xx — у сайта заминка
+            if r.status_code != 429 and r.status_code < 500:
+                break
+        except Exception as e:
+            last = str(e)[:90]
+        if attempt < tries and not out_of_time():
+            time.sleep(min(3 * attempt, 8))
+    log("  ! {} -> {}".format(url[:70], last))
+    return None
 
 
 def meta(page, prop):
@@ -2307,8 +2325,27 @@ def publish_one(state, pool):
         try:
             return _do_publish(state, rig, counter)
         except NoImage as e:
-            log("  ⤼ пропуск «{}»: не нашёл картинку".format(str(e)[:45]))
-            state["posted"].append(rig["id"])
+            # Картинка не нашлась. Раньше риг тут же записывался в
+            # опубликованные и терялся навсегда — а причина чаще всего
+            # временная: сайт ответил 429, Airtable отвалился по
+            # таймауту, поиск картинок не отозвался. За один такой день
+            # канал молчал, а десяток ригов сгорел впустую.
+            #
+            # Теперь промах только засчитывается. Риг выбывает лишь
+            # после NO_IMAGE_STRIKES неудач в разных запусках — значит,
+            # картинки у него действительно нет.
+            strikes = state.setdefault("no_image", {})
+            n = int(strikes.get(rig["id"], 0)) + 1
+            strikes[rig["id"]] = n
+            limit = int(getattr(config, "NO_IMAGE_STRIKES", 3))
+            if n >= limit:
+                log("  ⤼ «{}»: картинки нет {} раз подряд — больше не "
+                    "предлагаю".format(str(e)[:40], n))
+                state["posted"].append(rig["id"])
+                strikes.pop(rig["id"], None)
+            else:
+                log("  ⤼ «{}»: картинка не нашлась ({}/{}), вернусь к нему "
+                    "позже".format(str(e)[:40], n, limit))
             save_state(state)
             if out_of_time():
                 return False
