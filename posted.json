@@ -1643,22 +1643,22 @@
   "a8bfb0cdfeb0c309",
   "018655e1209cc477",
   "72103023c4794617",
-  "4312c79beac86481"
+  "4312c79beac86481",
+  "11971456b2f4278e"
  ],
  "sources": [
   "blendkit",
   "blendkit",
   "blendkit",
-  "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 925,
+ "counter": 926,
  "archive_page": 1084,
  "buffet_index": 26950,
  "airtable_index": 12888,
  "last_post_ts": 1796801046.800558,
  "image_hashes": [
-  "539ec28ebaede9dd",
   "fcd75836b3277356",
   "1a92ed375a9807c4",
   "0e574c606f8661cd",
@@ -2157,7 +2157,8 @@
   "eeb959cb57dd72b9",
   "a976ca5e2d9dca16",
   "c6164d9f0b4d3776",
-  "dff8635a3239b958"
+  "dff8635a3239b958",
+  "764cb48b749b206e"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2376,6 +2377,7 @@
   "dana",
   "daredevil v4 rigged lowpoly",
   "dark evil dragon",
+  "dark fantasy wizard rigged animated",
   "dark knight rigged animated",
   "dark waters jinx",
   "david",
@@ -3559,6 +3561,7 @@
   "blenderkit.com/asset-gallery-detail/a6d57996-1bc4-4a3c-abd8-ee3e16cef8fe",
   "blenderkit.com/asset-gallery-detail/a803b139-1353-4a69-8bec-e945279de1b7",
   "blenderkit.com/asset-gallery-detail/a99b3d1c-5dee-4562-a8c0-3aaa33dc414f",
+  "blenderkit.com/asset-gallery-detail/a9c9b934-8ecf-444e-9734-54df6485490e",
   "blenderkit.com/asset-gallery-detail/ac3359c6-9dae-4a1f-b792-2acf632c852d",
   "blenderkit.com/asset-gallery-detail/ace79133-be5b-4fa5-b135-14b9ac585f0d",
   "blenderkit.com/asset-gallery-detail/ad130768-fffb-4fc0-a2a2-355e6e949bf3",
