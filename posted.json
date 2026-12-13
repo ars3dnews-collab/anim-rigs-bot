@@ -1654,7 +1654,8 @@
   "7c4a20d614bfec46",
   "86358922d5346102",
   "cd1c7dec94ff51c2",
-  "42d81265a211b447"
+  "42d81265a211b447",
+  "e429a3ce8dc3ba3e"
  ],
  "sources": [
   "blendkit",
@@ -1663,13 +1664,12 @@
   "blendkit",
   "blendkit"
  ],
- "counter": 936,
- "archive_page": 1090,
- "buffet_index": 27100,
- "airtable_index": 12960,
+ "counter": 937,
+ "archive_page": 1092,
+ "buffet_index": 27150,
+ "airtable_index": 12984,
  "last_post_ts": 1797072642.5030205,
  "image_hashes": [
-  "26012ed619531ee8",
   "235faf168210623d",
   "b74337fff7523e7c",
   "a7acaca5916a3af0",
@@ -2168,7 +2168,8 @@
   "faf8ffbc7227225c",
   "4b28a5caec4ed50d",
   "4e1654233f51114e",
-  "15a560cf20795ecc"
+  "15a560cf20795ecc",
+  "80c3c363ebe2208d"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2961,6 +2962,7 @@
   "stylized muscular male character",
   "stylized punk boy character",
   "stylized robot transform",
+  "stylized rpg monster infernal demon",
   "stylized snowman rigged",
   "stylized sport girl",
   "stylized wolf warrior rigged animated",
@@ -3491,6 +3493,7 @@
   "blenderkit.com/asset-gallery-detail/5c41688f-618c-49a4-9afd-2593cbeb4eea",
   "blenderkit.com/asset-gallery-detail/5c55f59d-9556-4260-ab7b-ff4942ea4b13",
   "blenderkit.com/asset-gallery-detail/5c78769b-a2e2-42d5-8ab7-0bdc6ae9c89a",
+  "blenderkit.com/asset-gallery-detail/5e214c65-1329-44ea-bc4b-f237324a0fcb",
   "blenderkit.com/asset-gallery-detail/5f4d5c51-41c4-4b02-91a7-fdd5d81f6f4b",
   "blenderkit.com/asset-gallery-detail/5fc3f23e-b5c0-4fdc-8cf8-e8b74f9a0d5f",
   "blenderkit.com/asset-gallery-detail/60ad9cfd-9fa7-4023-b15e-02d9c71d3903",
@@ -4033,7 +4036,7 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2928,
- "blendswap_page": 244,
+ "blenderkit_index": 2940,
+ "blendswap_page": 245,
  "no_image": {}
 }
