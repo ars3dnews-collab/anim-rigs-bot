@@ -1655,7 +1655,8 @@
   "86358922d5346102",
   "cd1c7dec94ff51c2",
   "42d81265a211b447",
-  "e429a3ce8dc3ba3e"
+  "e429a3ce8dc3ba3e",
+  "57d0ba49df4e848c"
  ],
  "sources": [
   "blendkit",
@@ -1664,13 +1665,12 @@
   "blendkit",
   "blendkit"
  ],
- "counter": 937,
+ "counter": 938,
  "archive_page": 1092,
  "buffet_index": 27150,
  "airtable_index": 12984,
  "last_post_ts": 1797178830.014401,
  "image_hashes": [
-  "235faf168210623d",
   "b74337fff7523e7c",
   "a7acaca5916a3af0",
   "01d1bb60d48f8b6d",
@@ -2169,7 +2169,8 @@
   "4b28a5caec4ed50d",
   "4e1654233f51114e",
   "15a560cf20795ecc",
-  "80c3c363ebe2208d"
+  "80c3c363ebe2208d",
+  "ee9d23ba606d2743"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2392,6 +2393,7 @@
   "dark fantasy wizard rigged animated",
   "dark knight rigged animated",
   "dark waters jinx",
+  "darkknight longsword gameready",
   "david",
   "dawn",
   "daxter",
@@ -3673,6 +3675,7 @@
   "blenderkit.com/asset-gallery-detail/e8317518-cfcd-469c-8832-15f7e60c0225",
   "blenderkit.com/asset-gallery-detail/e90b5a03-e622-49a4-a1ee-b35506b1d4d5",
   "blenderkit.com/asset-gallery-detail/e95de4d7-23ca-4766-9cdd-1c0738ff20dc",
+  "blenderkit.com/asset-gallery-detail/e9758638-c1a0-4e8a-a470-b5fa453eb7cd",
   "blenderkit.com/asset-gallery-detail/eaca0880-5aba-4039-afee-02c058814063",
   "blenderkit.com/asset-gallery-detail/ed0969cf-fdca-4a1b-88ba-51e2351d25d6",
   "blenderkit.com/asset-gallery-detail/ed678471-c7b5-49c0-8037-16754eb50a1c",
