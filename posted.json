@@ -1667,22 +1667,22 @@
   "31ca93176e25933c",
   "4c114cf9a17ed933",
   "7aadeec546d82712",
-  "e18a394a0eb6a400"
+  "e18a394a0eb6a400",
+  "20db559a7dcf1eaa"
  ],
  "sources": [
   "blendkit",
-  "blendkit",
   "animation-buffet",
   "blendkit",
-  "airtable"
+  "airtable",
+  "blendkit"
  ],
- "counter": 949,
+ "counter": 950,
  "archive_page": 1100,
  "buffet_index": 27350,
  "airtable_index": 13080,
  "last_post_ts": 1797517290.8351872,
  "image_hashes": [
-  "a9a0dda87fbd37e5",
   "e8418250676889e1",
   "aaf94c3ceafaba06",
   "5f93e700d9f25556",
@@ -2181,7 +2181,8 @@
   "603f83c1dad9eb0e",
   "ae67328b841aa103",
   "0ee9288c4fad341b",
-  "5c53a973ffd6ff50"
+  "5c53a973ffd6ff50",
+  "3fe76ba938f9c85d"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2271,6 +2272,7 @@
   "bird",
   "bit",
   "black bear rigged",
+  "black horse rigged",
   "black man",
   "black panther",
   "black tiger",
@@ -3688,6 +3690,7 @@
   "blenderkit.com/asset-gallery-detail/da1a9a44-2c67-4b14-bdb2-18eacfd0dfca",
   "blenderkit.com/asset-gallery-detail/daecf7ba-1ca8-435f-83f1-2f0febbaca98",
   "blenderkit.com/asset-gallery-detail/dba6a136-a466-4bb2-9584-9d10b707f94c",
+  "blenderkit.com/asset-gallery-detail/dbbeb31f-5b6c-444d-b333-f41b4f6b3905",
   "blenderkit.com/asset-gallery-detail/dc693e53-d3aa-4816-8714-cd4009117005",
   "blenderkit.com/asset-gallery-detail/de5df27f-0d1f-4d03-9cb1-8211a96c81f0",
   "blenderkit.com/asset-gallery-detail/dfc15535-1028-4b34-bf87-0edbdfe067e8",
