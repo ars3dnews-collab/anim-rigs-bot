@@ -1666,22 +1666,22 @@
   "7d2336145ccf4adc",
   "31ca93176e25933c",
   "4c114cf9a17ed933",
-  "7aadeec546d82712"
+  "7aadeec546d82712",
+  "e18a394a0eb6a400"
  ],
  "sources": [
   "blendkit",
   "blendkit",
-  "blendkit",
   "animation-buffet",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 948,
- "archive_page": 1098,
- "buffet_index": 27300,
- "airtable_index": 13056,
+ "counter": 949,
+ "archive_page": 1100,
+ "buffet_index": 27350,
+ "airtable_index": 13080,
  "last_post_ts": 1797492104.0333917,
  "image_hashes": [
-  "491b0717f5fd6b47",
   "a9a0dda87fbd37e5",
   "e8418250676889e1",
   "aaf94c3ceafaba06",
@@ -2180,7 +2180,8 @@
   "4e4f2e140c227ec8",
   "603f83c1dad9eb0e",
   "ae67328b841aa103",
-  "0ee9288c4fad341b"
+  "0ee9288c4fad341b",
+  "5c53a973ffd6ff50"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2370,6 +2371,7 @@
   "cloud",
   "clownfish swimming",
   "coach character rigged",
+  "coco",
   "cody",
   "cogswell dragon",
   "cold zone special forces rigged animated",
@@ -3781,6 +3783,7 @@
   "dkolpakov.gumroad.com/l/tyler",
   "friggingawesome.gumroad.com/l/kaylaunlimited",
   "friggingawesome.gumroad.com/l/ricardo",
+  "gaastonac.gumroad.com/l/lvwmd",
   "gameanim.com/product/azri-rig",
   "github.com/yantor3d/mechcatrig",
   "gum.co/andre",
@@ -4069,8 +4072,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 2976,
- "blendswap_page": 248,
+ "blenderkit_index": 2988,
+ "blendswap_page": 249,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
