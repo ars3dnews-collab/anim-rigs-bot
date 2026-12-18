@@ -1673,22 +1673,22 @@
   "60e4a3ef62338d23",
   "b257202440276aab",
   "ee802cd462a11eaa",
-  "32c32bebc689f271"
+  "32c32bebc689f271",
+  "9217c176afc091f2"
  ],
  "sources": [
-  "animation-buffet",
   "blendkit",
   "animation-buffet",
+  "blendkit",
   "blendkit",
   "blendkit"
  ],
- "counter": 955,
+ "counter": 956,
  "archive_page": 1104,
  "buffet_index": 27450,
  "airtable_index": 13128,
  "last_post_ts": 1797603844.9712925,
  "image_hashes": [
-  "0e4981ccd30015a2",
   "74e64e43f67a63da",
   "f9e916776009f7f9",
   "000a6dc3b0086b46",
@@ -2187,7 +2187,8 @@
   "776946b96d6053ba",
   "e31971925944df2a",
   "9b92c9e687f3c51c",
-  "a79cf188ae7b098a"
+  "a79cf188ae7b098a",
+  "7a125c4bf0532d35"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2482,6 +2483,7 @@
   "executioner monster bloody rigged",
   "executioner monster clean rigged",
   "executioner rigged game ready",
+  "eyeless oracle red rigged",
   "eyes",
   "facial",
   "fantasy creature rigged",
@@ -3593,6 +3595,7 @@
   "blenderkit.com/asset-gallery-detail/854e00b7-c9d4-4611-86af-1b3ac9aade51",
   "blenderkit.com/asset-gallery-detail/85daffee-d05e-4320-a135-5ed686109bde",
   "blenderkit.com/asset-gallery-detail/862fd8c3-ba0d-4c4b-a23a-db8daf3fad28",
+  "blenderkit.com/asset-gallery-detail/874041fb-6fa8-45ce-99c7-e62125b0677e",
   "blenderkit.com/asset-gallery-detail/87b4af0c-b3a2-4ce0-a038-eebed6253a24",
   "blenderkit.com/asset-gallery-detail/87ca916e-11af-4d8e-aedf-85040e9cdfb5",
   "blenderkit.com/asset-gallery-detail/88004388-a6b1-4818-9663-799bcd1193b7",
