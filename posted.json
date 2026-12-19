@@ -1675,22 +1675,22 @@
   "ee802cd462a11eaa",
   "32c32bebc689f271",
   "9217c176afc091f2",
-  "d5480b069a4c6953"
+  "d5480b069a4c6953",
+  "eecf262533d93e8e"
  ],
  "sources": [
-  "animation-buffet",
+  "blendkit",
   "blendkit",
   "blendkit",
   "blendkit",
   "blendkit"
  ],
- "counter": 957,
- "archive_page": 1104,
- "buffet_index": 27450,
- "airtable_index": 13128,
+ "counter": 958,
+ "archive_page": 1106,
+ "buffet_index": 27500,
+ "airtable_index": 13152,
  "last_post_ts": 1797604158.2637022,
  "image_hashes": [
-  "f9e916776009f7f9",
   "000a6dc3b0086b46",
   "73d456cf668dc2ba",
   "2408df8deb79fcbb",
@@ -2189,7 +2189,8 @@
   "9b92c9e687f3c51c",
   "a79cf188ae7b098a",
   "7a125c4bf0532d35",
-  "7f05ea96c697c609"
+  "7f05ea96c697c609",
+  "933fde38fa186987"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2888,6 +2889,7 @@
   "sanae",
   "savannah lioness",
   "sci fi dragon animated",
+  "sci fi gothic heavy armor warrior black",
   "sci fi soldier animated rigged",
   "sci fi spartan vanguard",
   "scifi junk mecha",
@@ -3590,6 +3592,7 @@
   "blenderkit.com/asset-gallery-detail/809d10ab-335a-4ef8-a54e-81a479861691",
   "blenderkit.com/asset-gallery-detail/80d42087-78d3-46df-9c22-5bbe0658592f",
   "blenderkit.com/asset-gallery-detail/8195591c-ca68-4bd6-ba8c-b00f856bf144",
+  "blenderkit.com/asset-gallery-detail/81e1bb73-6d11-4393-8d0f-c6326ba24c9d",
   "blenderkit.com/asset-gallery-detail/8218fa69-1e4f-4317-bd31-3806e135b4df",
   "blenderkit.com/asset-gallery-detail/828a9549-6492-4ef2-852e-48891cae248a",
   "blenderkit.com/asset-gallery-detail/82e2f5c2-de57-45b8-b3aa-99deab49a20d",
@@ -4096,8 +4099,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3012,
- "blendswap_page": 251,
+ "blenderkit_index": 3024,
+ "blendswap_page": 252,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
