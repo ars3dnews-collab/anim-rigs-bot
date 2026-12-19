@@ -1679,22 +1679,22 @@
   "eecf262533d93e8e",
   "fac5e407e01b9370",
   "b7d9206f2ad8fafb",
-  "1511d531a3a0dc01"
+  "1511d531a3a0dc01",
+  "a59b0a6c41ffcff2"
  ],
  "sources": [
   "blendkit",
-  "blendkit",
   "animation-buffet",
   "blendkit",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 961,
- "archive_page": 1108,
- "buffet_index": 27550,
- "airtable_index": 13176,
+ "counter": 962,
+ "archive_page": 1110,
+ "buffet_index": 27600,
+ "airtable_index": 13200,
  "last_post_ts": 1797685106.5408301,
  "image_hashes": [
-  "3c2f386404408858",
   "223a93f905c64318",
   "da4bf060a7b9b479",
   "1718b8e3643ae4b1",
@@ -2193,7 +2193,8 @@
   "933fde38fa186987",
   "bf2b29909150bf08",
   "7a4ccbe257358d9d",
-  "4908711b6c0806d4"
+  "4908711b6c0806d4",
+  "f70474b1c90a9801"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2822,6 +2823,7 @@
   "popeye",
   "poseman 1 2 4",
   "princess azula rigged",
+  "proog",
   "prop bundle",
   "psylocke",
   "pteranodon",
@@ -4058,6 +4060,7 @@
   "store.animschool.edu/product/malcolm-2-0-2",
   "store.steampowered.com/app/652150/oats_studios__volume_1_assets",
   "studio.blender.org",
+  "studio.blender.org/characters/5d4057926368df033f853f4b/v2",
   "studio.blender.org/characters/5d4186a55f3a2010b878fd56/v1",
   "studio.blender.org/characters/ballan-wrasse/v1",
   "studio.blender.org/characters/cat/v1",
@@ -4108,8 +4111,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3036,
- "blendswap_page": 253,
+ "blenderkit_index": 3048,
+ "blendswap_page": 254,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
