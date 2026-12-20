@@ -1683,22 +1683,22 @@
   "a59b0a6c41ffcff2",
   "2d74c1ea0767ff24",
   "599cf6c97468c521",
-  "c54da3e5d35d8c3f"
+  "c54da3e5d35d8c3f",
+  "5ceec0c5094d7760"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "airtable",
   "blendkit",
-  "animation-buffet"
+  "animation-buffet",
+  "blendkit"
  ],
- "counter": 965,
+ "counter": 966,
  "archive_page": 1112,
  "buffet_index": 27650,
  "airtable_index": 13224,
  "last_post_ts": 1797752016.2237031,
  "image_hashes": [
-  "1af1bf1722f31ea8",
   "1a44c7fc3971d5f6",
   "8ef0409ef0035a42",
   "67af701f7880eda7",
@@ -2197,7 +2197,8 @@
   "f70474b1c90a9801",
   "a98b5ed2d41cacb1",
   "8a0596f1d30e1648",
-  "e13a5ae47722c65e"
+  "e13a5ae47722c65e",
+  "a54503f2a0734357"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2408,6 +2409,7 @@
   "critter studio",
   "crocodile",
   "crossbow",
+  "crossbowman medieval archer",
   "crt dude",
   "crusader knight poleaxe red rigged",
   "crystal crab",
@@ -3467,6 +3469,7 @@
   "blenderkit.com/asset-gallery-detail/1fa4cc66-cbd0-4861-92d7-1b7a82052223",
   "blenderkit.com/asset-gallery-detail/2139b495-623c-43ec-b49f-8d9ae4b7e090",
   "blenderkit.com/asset-gallery-detail/213b303e-e6e6-4c44-80bf-a7294ba339a0",
+  "blenderkit.com/asset-gallery-detail/22737c1b-09ea-42c8-ac2b-82edb4138450",
   "blenderkit.com/asset-gallery-detail/233966a8-e95d-4e71-a5a0-985e27454245",
   "blenderkit.com/asset-gallery-detail/23921bf9-9341-4a1f-908a-4c917390adf6",
   "blenderkit.com/asset-gallery-detail/246d1e61-eac8-420c-ad83-579b9be16ccd",
