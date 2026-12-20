@@ -1684,22 +1684,22 @@
   "2d74c1ea0767ff24",
   "599cf6c97468c521",
   "c54da3e5d35d8c3f",
-  "5ceec0c5094d7760"
+  "5ceec0c5094d7760",
+  "3225036bc321c6fa"
  ],
  "sources": [
   "airtable",
-  "airtable",
   "blendkit",
   "animation-buffet",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 966,
- "archive_page": 1112,
- "buffet_index": 27650,
- "airtable_index": 13224,
+ "counter": 967,
+ "archive_page": 1114,
+ "buffet_index": 27700,
+ "airtable_index": 13248,
  "last_post_ts": 1797752176.3794463,
  "image_hashes": [
-  "1a44c7fc3971d5f6",
   "8ef0409ef0035a42",
   "67af701f7880eda7",
   "025352f0a1516168",
@@ -2198,7 +2198,8 @@
   "a98b5ed2d41cacb1",
   "8a0596f1d30e1648",
   "e13a5ae47722c65e",
-  "a54503f2a0734357"
+  "a54503f2a0734357",
+  "696d8878f0232665"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -3104,6 +3105,7 @@
   "urban chic",
   "urban pacification unit",
   "urban streetwear child male character",
+  "uromastyx lizard",
   "vayne valorant",
   "velvet demon girl",
   "venom",
@@ -4110,6 +4112,7 @@
   "truongcgartist.gumroad.com/l/gnomerig",
   "truongcgartist.gumroad.com/l/godzilla",
   "truongcgartist.gumroad.com/l/lizardcreature",
+  "truongcgartist.gumroad.com/l/lizardrig",
   "truongcgartist.gumroad.com/l/lurker",
   "truongcgartist.gumroad.com/l/meerkat",
   "truongcgartist.gumroad.com/l/mikefreeman",
@@ -4123,8 +4126,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3060,
- "blendswap_page": 255,
+ "blenderkit_index": 3072,
+ "blendswap_page": 256,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
