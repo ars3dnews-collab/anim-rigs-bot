@@ -1693,22 +1693,22 @@
   "8413ea05bb6dc781",
   "d536e9bd09a1c50d",
   "e4140ba3d705afd7",
-  "1ae680bd9b715101"
+  "1ae680bd9b715101",
+  "395a1f99c13cb671"
  ],
  "sources": [
   "blendkit",
   "blendkit",
   "blendkit",
-  "blendkit",
-  "blender-studio"
+  "blender-studio",
+  "blendkit"
  ],
- "counter": 975,
+ "counter": 976,
  "archive_page": 1120,
  "buffet_index": 27850,
  "airtable_index": 13320,
  "last_post_ts": 1797860041.393345,
  "image_hashes": [
-  "8300732cc6e533b2",
   "6f4c999b9c4c3559",
   "3a53f8de90988207",
   "6622f259ab9e8903",
@@ -2207,7 +2207,8 @@
   "f86dd733f9b19a84",
   "3b239cc684b4653d",
   "5259e7bd7b5567bd",
-  "c67ac5753c045c3e"
+  "c67ac5753c045c3e",
+  "844b3babc38f6f5c"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -3029,6 +3030,7 @@
   "stylized game ready character diana",
   "stylized girl varsity jacket character",
   "stylized knight",
+  "stylized male lifeguard",
   "stylized middle aged man rigged",
   "stylized muscular barbarian base mesh",
   "stylized muscular male character",
@@ -3802,6 +3804,7 @@
   "blenderkit.com/asset-gallery-detail/f4d4ba28-c542-4be7-b346-5d7e033ef168",
   "blenderkit.com/asset-gallery-detail/f5553e39-ce82-4b2d-90a3-fc200784775d",
   "blenderkit.com/asset-gallery-detail/f5878510-999a-4367-97e1-42c3fae47be6",
+  "blenderkit.com/asset-gallery-detail/f6d3c390-ceac-44ec-85d3-991a59fe41df",
   "blenderkit.com/asset-gallery-detail/f6d4047d-c5b5-4071-b04c-18dacd9f6b2b",
   "blenderkit.com/asset-gallery-detail/f725f37d-93d3-49b8-a8b2-a13da263f0ae",
   "blenderkit.com/asset-gallery-detail/f7636c24-2330-4d12-bca4-dcd9550d910f",
