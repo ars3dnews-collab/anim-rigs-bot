@@ -1692,22 +1692,22 @@
   "e6f54160735c5d9f",
   "8413ea05bb6dc781",
   "d536e9bd09a1c50d",
-  "e4140ba3d705afd7"
+  "e4140ba3d705afd7",
+  "1ae680bd9b715101"
  ],
  "sources": [
   "blendkit",
   "blendkit",
   "blendkit",
   "blendkit",
-  "blendkit"
+  "blender-studio"
  ],
- "counter": 974,
+ "counter": 975,
  "archive_page": 1120,
  "buffet_index": 27850,
  "airtable_index": 13320,
  "last_post_ts": 1797832097.993964,
  "image_hashes": [
-  "febdc5d1733f6657",
   "8300732cc6e533b2",
   "6f4c999b9c4c3559",
   "3a53f8de90988207",
@@ -2206,7 +2206,8 @@
   "60a2a0602642d1b1",
   "f86dd733f9b19a84",
   "3b239cc684b4653d",
-  "5259e7bd7b5567bd"
+  "5259e7bd7b5567bd",
+  "c67ac5753c045c3e"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2957,6 +2958,7 @@
   "sky",
   "slowpoke",
   "snow",
+  "snow studio",
   "snow v4",
   "sonic sonic mania",
   "sophia",
@@ -4110,6 +4112,7 @@
   "studio.blender.org/characters/rain/v4",
   "studio.blender.org/characters/security-bot/v1",
   "studio.blender.org/characters/snow/v2",
+  "studio.blender.org/characters/snow/v5",
   "studio.blender.org/characters/space-creatures/v1",
   "studio.blender.org/characters/storm/v1",
   "studio.blender.org/characters/vincent/v1",
