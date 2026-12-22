@@ -1697,22 +1697,22 @@
   "395a1f99c13cb671",
   "cd24d66dd688d370",
   "09a5350e1f687689",
-  "06e0d85dc6e1803a"
+  "06e0d85dc6e1803a",
+  "ddff16118374e2ee"
  ],
  "sources": [
-  "blender-studio",
   "blendkit",
   "blendkit",
   "blendkit",
-  "animation-buffet"
+  "animation-buffet",
+  "blendkit"
  ],
- "counter": 979,
+ "counter": 980,
  "archive_page": 1122,
  "buffet_index": 27900,
  "airtable_index": 13344,
  "last_post_ts": 1797933139.4228413,
  "image_hashes": [
-  "f287e3858b5c5f81",
   "61c0f9dbc672580b",
   "c6fa2457bd9a7959",
   "404f7ee3d02832d2",
@@ -2211,7 +2211,8 @@
   "844b3babc38f6f5c",
   "14e88510ef999fc3",
   "3c35fdd85c82321e",
-  "8a71769ab696e452"
+  "8a71769ab696e452",
+  "7dc2c90e4e8fa9a5"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2346,6 +2347,7 @@
   "bulbasaur",
   "bulk",
   "bull",
+  "bull moose white",
   "bull shark rigged",
   "bullhorn beast rigged",
   "bumblebee",
@@ -3621,6 +3623,7 @@
   "blenderkit.com/asset-gallery-detail/6a6f83b0-372d-408b-97c4-09866a11d1b6",
   "blenderkit.com/asset-gallery-detail/6c91f3cf-002b-473d-8e5b-b51e2ebf1d49",
   "blenderkit.com/asset-gallery-detail/6d70a095-0432-4093-be5d-7eed3a2114b8",
+  "blenderkit.com/asset-gallery-detail/6efb6245-fd4f-45fd-b660-93cf0eede76e",
   "blenderkit.com/asset-gallery-detail/6f8e28f6-2e62-4f74-a378-d4b942598aaa",
   "blenderkit.com/asset-gallery-detail/704a39ff-0bf2-487d-8ad9-c4ed323b8a2b",
   "blenderkit.com/asset-gallery-detail/72d9eb66-2f0d-44bc-bc30-143755131bb9",
