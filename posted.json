@@ -1706,22 +1706,22 @@
   "1bc8541439935262",
   "0ab1fbaeb95c019d",
   "4d330670531e4ea0",
-  "8abe9c57947e554e"
+  "8abe9c57947e554e",
+  "71d4249cac6e626a"
  ],
  "sources": [
   "airtable",
   "airtable",
-  "airtable",
   "animation-buffet",
-  "blendkit"
+  "blendkit",
+  "animation-buffet"
  ],
- "counter": 988,
+ "counter": 989,
  "archive_page": 1128,
  "buffet_index": 28050,
  "airtable_index": 13416,
  "last_post_ts": 1798043748.5326567,
  "image_hashes": [
-  "ab41d4af70f3a237",
   "d9d9ed8f41e36ac8",
   "8bc81bdc2106de76",
   "47aa68cbe76ecac1",
@@ -2220,7 +2220,8 @@
   "cb3f49fad2f0d6fc",
   "f7597c8eb66a3ae2",
   "a03ff3cb1c9e21de",
-  "d1b5d59628ce94e8"
+  "d1b5d59628ce94e8",
+  "00efc0c711d1a0f5"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2426,6 +2427,7 @@
   "colin character animated",
   "common brimstone bear rigged",
   "companionx",
+  "companionz",
   "conan",
   "cozy stylized girl in orange sweater",
   "crab",
@@ -3345,6 +3347,7 @@
   "animationbuffet.blogspot.com/2016/03/agentz.html",
   "animationbuffet.blogspot.com/2016/03/cody.html",
   "animationbuffet.blogspot.com/2016/03/companionx.html",
+  "animationbuffet.blogspot.com/2016/03/companionz.html",
   "animationbuffet.blogspot.com/2016/03/eleven.html",
   "animationbuffet.blogspot.com/2016/03/fred.html",
   "animationbuffet.blogspot.com/2016/03/tuna.html",
