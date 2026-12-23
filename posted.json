@@ -1701,22 +1701,22 @@
   "ddff16118374e2ee",
   "7ab882af6525a5e2",
   "b52a43636f48d713",
-  "de9650d13463ba3f"
+  "de9650d13463ba3f",
+  "414032a62e82ecd3"
  ],
  "sources": [
-  "animation-buffet",
   "blendkit",
   "blendkit",
   "blendkit",
-  "blendkit"
+  "blendkit",
+  "airtable"
  ],
- "counter": 983,
- "archive_page": 1124,
- "buffet_index": 27950,
- "airtable_index": 13368,
+ "counter": 984,
+ "archive_page": 1126,
+ "buffet_index": 28000,
+ "airtable_index": 13392,
  "last_post_ts": 1797960342.6101184,
  "image_hashes": [
-  "f0c58c3d4ba09935",
   "2b40fcc34588a140",
   "4e0bd4fef099029a",
   "f623fe183be7eb05",
@@ -2215,7 +2215,8 @@
   "7dc2c90e4e8fa9a5",
   "98448b5cddf99e73",
   "cd4fa8a637bdd321",
-  "ba4e2849356fb0a8"
+  "ba4e2849356fb0a8",
+  "4ef0e2d4e78cbdcb"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2276,6 +2277,7 @@
   "athletic male character",
   "athletic woman",
   "aurora fox rigged",
+  "autumn",
   "azri",
   "baby crocodile animated rigged",
   "bald eagle",
@@ -3870,6 +3872,7 @@
   "cloud.blender.org/p/settlers/5eaab274195e169b5f5eced9",
   "cloud.blender.org/p/settlers/5eb976b7abf8fcd0af056fb2",
   "cloud.blender.org/p/settlers/5ed8c8e62cbf9f95dffb40cc",
+  "cloud.blender.org/p/spring/5ca5db31bad6100b1908f534",
   "cromacore.gumroad.com/l/aloyrig",
   "cubebrush.co/antcgi/products/arumlw/reaper-dynamics-rig",
   "cubebrush.co/elisemathez/products/vei6g/red-dragon-free-rig",
@@ -4174,8 +4177,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3132,
- "blendswap_page": 261,
+ "blenderkit_index": 3144,
+ "blendswap_page": 262,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
