@@ -1704,22 +1704,22 @@
   "de9650d13463ba3f",
   "414032a62e82ecd3",
   "1bc8541439935262",
-  "0ab1fbaeb95c019d"
+  "0ab1fbaeb95c019d",
+  "4d330670531e4ea0"
  ],
  "sources": [
   "blendkit",
-  "blendkit",
   "airtable",
   "airtable",
-  "airtable"
+  "airtable",
+  "animation-buffet"
  ],
- "counter": 986,
- "archive_page": 1126,
- "buffet_index": 28000,
- "airtable_index": 13392,
+ "counter": 987,
+ "archive_page": 1128,
+ "buffet_index": 28050,
+ "airtable_index": 13416,
  "last_post_ts": 1798017097.9969394,
  "image_hashes": [
-  "f623fe183be7eb05",
   "efd212b682286802",
   "ab41d4af70f3a237",
   "d9d9ed8f41e36ac8",
@@ -2218,7 +2218,8 @@
   "ba4e2849356fb0a8",
   "4ef0e2d4e78cbdcb",
   "cb3f49fad2f0d6fc",
-  "f7597c8eb66a3ae2"
+  "f7597c8eb66a3ae2",
+  "a03ff3cb1c9e21de"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2229,6 +2230,7 @@
   "ace",
   "adam",
   "aero",
+  "agentx",
   "agentz",
   "ahsoka tano",
   "aisha",
@@ -3337,6 +3339,7 @@
   "animationbuffet.blogspot.com/2015/04/stylized-female.html",
   "animationbuffet.blogspot.com/2015/04/urban-pacification-unit.html",
   "animationbuffet.blogspot.com/2015/07/cogswell-dragon.html",
+  "animationbuffet.blogspot.com/2016/03/agentx.html",
   "animationbuffet.blogspot.com/2016/03/agentz.html",
   "animationbuffet.blogspot.com/2016/03/cody.html",
   "animationbuffet.blogspot.com/2016/03/companionx.html",
@@ -4183,8 +4186,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3144,
- "blendswap_page": 262,
+ "blenderkit_index": 3156,
+ "blendswap_page": 263,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
