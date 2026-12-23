@@ -1705,22 +1705,22 @@
   "414032a62e82ecd3",
   "1bc8541439935262",
   "0ab1fbaeb95c019d",
-  "4d330670531e4ea0"
+  "4d330670531e4ea0",
+  "8abe9c57947e554e"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "airtable",
   "airtable",
-  "animation-buffet"
+  "animation-buffet",
+  "blendkit"
  ],
- "counter": 987,
+ "counter": 988,
  "archive_page": 1128,
  "buffet_index": 28050,
  "airtable_index": 13416,
  "last_post_ts": 1798043592.330611,
  "image_hashes": [
-  "efd212b682286802",
   "ab41d4af70f3a237",
   "d9d9ed8f41e36ac8",
   "8bc81bdc2106de76",
@@ -2219,7 +2219,8 @@
   "4ef0e2d4e78cbdcb",
   "cb3f49fad2f0d6fc",
   "f7597c8eb66a3ae2",
-  "a03ff3cb1c9e21de"
+  "a03ff3cb1c9e21de",
+  "d1b5d59628ce94e8"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2592,6 +2593,7 @@
   "gorilla",
   "goron",
   "great dane",
+  "green goblin rigged lowpoly",
   "green robot",
   "greeny anime elf stylized character",
   "grey matter gary",
@@ -3672,6 +3674,7 @@
   "blenderkit.com/asset-gallery-detail/8218fa69-1e4f-4317-bd31-3806e135b4df",
   "blenderkit.com/asset-gallery-detail/828a9549-6492-4ef2-852e-48891cae248a",
   "blenderkit.com/asset-gallery-detail/82e2f5c2-de57-45b8-b3aa-99deab49a20d",
+  "blenderkit.com/asset-gallery-detail/84c2b614-5412-453c-94be-63b8d7960a30",
   "blenderkit.com/asset-gallery-detail/84c34f99-9bc9-4c70-9053-cfe6540939cf",
   "blenderkit.com/asset-gallery-detail/854c6797-1caa-47ed-ab2e-55ff7ff6052d",
   "blenderkit.com/asset-gallery-detail/854e00b7-c9d4-4611-86af-1b3ac9aade51",
