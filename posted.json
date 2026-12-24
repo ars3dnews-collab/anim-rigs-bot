@@ -1711,22 +1711,22 @@
   "7941ba62ab255e30",
   "758ff1ff5ec73280",
   "bcdbfca35286ddee",
-  "5729c400d45d1a27"
+  "5729c400d45d1a27",
+  "299758098f91af7e"
  ],
  "sources": [
-  "animation-buffet",
   "blendkit",
   "airtable",
   "blendkit",
+  "blendkit",
   "blendkit"
  ],
- "counter": 993,
+ "counter": 994,
  "archive_page": 1132,
  "buffet_index": 28150,
  "airtable_index": 13464,
  "last_post_ts": 1798126799.9278388,
  "image_hashes": [
-  "d77a3f40ddccdc98",
   "4da86650f7765e07",
   "7b6eeb722514b12b",
   "c27e4d58394ded4b",
@@ -2225,7 +2225,8 @@
   "372f1aed7415be06",
   "ec03ed466605e030",
   "de9c50a5b6dbed58",
-  "e62c75b3465e7908"
+  "e62c75b3465e7908",
+  "daf99a8891a77e11"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2306,6 +2307,7 @@
   "battledroid",
   "bdx droid",
   "bear",
+  "bearrior rigged animated",
   "beautiful woman base mesh body face rigged",
   "beetle juice lester green low poly",
   "beetle like creature rigged",
@@ -3510,6 +3512,7 @@
   "blenderkit.com/asset-gallery-detail/1377f6a8-7689-4ebc-b7d0-3848c431524b",
   "blenderkit.com/asset-gallery-detail/1414b2aa-134a-4465-822a-b7d04f78e779",
   "blenderkit.com/asset-gallery-detail/150adf10-2f7e-41cc-9418-2f1773b3b616",
+  "blenderkit.com/asset-gallery-detail/151d50cc-5e2b-4225-97c3-28f171df6f9c",
   "blenderkit.com/asset-gallery-detail/159dbd02-2bcd-4854-9fa6-fa9abd5e38cf",
   "blenderkit.com/asset-gallery-detail/15c019a9-1e6d-45b5-a4d6-b146d6ec9fc2",
   "blenderkit.com/asset-gallery-detail/15e6c650-fd6c-4e80-bee8-5f23bd0d8d68",
