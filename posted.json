@@ -1741,22 +1741,22 @@
   "3f40e047ead636cc",
   "8cb9a77cfbdd0e9a",
   "384c0449793ac124",
-  "96e6a936dd366b4a"
+  "96e6a936dd366b4a",
+  "52ec8643714330f1"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "blendkit",
   "animation-buffet",
+  "blendkit",
   "blendkit"
  ],
- "counter": 1022,
- "archive_page": 1150,
- "buffet_index": 28600,
- "airtable_index": 13680,
+ "counter": 1023,
+ "archive_page": 1152,
+ "buffet_index": 28650,
+ "airtable_index": 13704,
  "last_post_ts": 1798544789.8006887,
  "image_hashes": [
-  "e6ee78cf7d23f641",
   "3214d5b8bdc38228",
   "43b1de5d94b0c336",
   "70d7502986ed7669",
@@ -2255,7 +2255,8 @@
   "35c5fc6f22d77854",
   "0fb16ad571fb5a55",
   "6783d10e2cba8292",
-  "c03c83ab327f756f"
+  "c03c83ab327f756f",
+  "6f7d65449d719f8b"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -3235,6 +3236,7 @@
   "w 870 shotgun re4 remake",
   "waitress",
   "walking egg",
+  "warrior stylized white rigged lowpoly",
   "werewolf rigged animated",
   "whale studio",
   "whiskey the horse",
@@ -3759,6 +3761,7 @@
   "blenderkit.com/asset-gallery-detail/8218fa69-1e4f-4317-bd31-3806e135b4df",
   "blenderkit.com/asset-gallery-detail/828a9549-6492-4ef2-852e-48891cae248a",
   "blenderkit.com/asset-gallery-detail/82e2f5c2-de57-45b8-b3aa-99deab49a20d",
+  "blenderkit.com/asset-gallery-detail/83763e34-193c-4b23-98ca-32d15ffe18b2",
   "blenderkit.com/asset-gallery-detail/84c2b614-5412-453c-94be-63b8d7960a30",
   "blenderkit.com/asset-gallery-detail/84c34f99-9bc9-4c70-9053-cfe6540939cf",
   "blenderkit.com/asset-gallery-detail/854c6797-1caa-47ed-ab2e-55ff7ff6052d",
@@ -4292,8 +4295,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3288,
- "blendswap_page": 274,
+ "blenderkit_index": 3300,
+ "blendswap_page": 275,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
