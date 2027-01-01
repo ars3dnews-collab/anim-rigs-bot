@@ -1753,22 +1753,22 @@
   "8fe97d841422642b",
   "0d66de0d3f80e940",
   "f9037c02731c33f4",
-  "aef42c5c0894c427"
+  "aef42c5c0894c427",
+  "33afe8b5b8e41ae3"
  ],
  "sources": [
-  "blendkit",
   "airtable",
   "blendkit",
   "blendkit",
-  "blendkit"
+  "blendkit",
+  "animation-buffet"
  ],
- "counter": 1034,
- "archive_page": 1158,
- "buffet_index": 28800,
- "airtable_index": 13776,
+ "counter": 1035,
+ "archive_page": 1160,
+ "buffet_index": 28850,
+ "airtable_index": 13800,
  "last_post_ts": 1798736419.7578113,
  "image_hashes": [
-  "7a264ed646da766e",
   "99676926c3cd0064",
   "f398f3ca34716980",
   "038bf8443a28ef16",
@@ -2267,7 +2267,8 @@
   "3723aa06fb441d96",
   "9944f7f8d079b3c1",
   "367e03a8ad1e5ed2",
-  "8605609a3e5dc3ce"
+  "8605609a3e5dc3ce",
+  "5dfaa266b0c3eb54"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -2882,6 +2883,7 @@
   "monica",
   "monster",
   "moom",
+  "morpheus",
   "mort 1 1 0",
   "mortimer",
   "moxrig",
@@ -3373,6 +3375,7 @@
   "animationbuffet.blogspot.com/2011/03/sinka.html",
   "animationbuffet.blogspot.com/2011/09/hobo.html",
   "animationbuffet.blogspot.com/2011/09/malcolm.html",
+  "animationbuffet.blogspot.com/2011/09/morpheus.html",
   "animationbuffet.blogspot.com/2012/05/aero.html",
   "animationbuffet.blogspot.com/2012/05/balloo.html",
   "animationbuffet.blogspot.com/2012/05/billy-barker.html",
@@ -4328,8 +4331,8 @@
   "vimeo.com/172966210",
   "xiaoy96.gumroad.com/l/nfnug"
  ],
- "blenderkit_index": 3336,
- "blendswap_page": 278,
+ "blenderkit_index": 3348,
+ "blendswap_page": 279,
  "no_image": {
   "536dce47f5c3e145": 1,
   "55632fad8c3fface": 1,
