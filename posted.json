@@ -1760,22 +1760,22 @@
   "629c4b58c58df0b6",
   "57146150a1e911a3",
   "5f78ed29428ff1fb",
-  "a3325a03ade59ae4"
+  "a3325a03ade59ae4",
+  "dba6167a38b3f542"
  ],
  "sources": [
-  "airtable",
   "blendkit",
   "airtable",
+  "blendkit",
   "blendkit",
   "blendkit"
  ],
- "counter": 1041,
+ "counter": 1042,
  "archive_page": 1164,
  "buffet_index": 28950,
  "airtable_index": 13848,
  "last_post_ts": 1798895429.5824153,
  "image_hashes": [
-  "359f92ef85a7ecb7",
   "11d421a522a478c1",
   "dfacf97e8f9ee9af",
   "0fa7a043334057d4",
@@ -2274,7 +2274,8 @@
   "754156a7e40c0155",
   "7ff36265c69a642c",
   "0c023cff01abaecf",
-  "1f614811f3f2aaa7"
+  "1f614811f3f2aaa7",
+  "6d1c8a96ab812dad"
  ],
  "channel_names": [
   "3d chubby squirrel",
@@ -3122,6 +3123,7 @@
   "stick man v2",
   "stitch",
   "stone dragon",
+  "stone man animated",
   "storm studio",
   "street girl",
   "street man",
@@ -3750,6 +3752,7 @@
   "blenderkit.com/asset-gallery-detail/5c55f59d-9556-4260-ab7b-ff4942ea4b13",
   "blenderkit.com/asset-gallery-detail/5c78769b-a2e2-42d5-8ab7-0bdc6ae9c89a",
   "blenderkit.com/asset-gallery-detail/5ce9fe9a-7093-4824-8114-04a2b910fe50",
+  "blenderkit.com/asset-gallery-detail/5dab6c4a-78fb-4eb3-b989-743c6704b18a",
   "blenderkit.com/asset-gallery-detail/5e214c65-1329-44ea-bc4b-f237324a0fcb",
   "blenderkit.com/asset-gallery-detail/5f4d5c51-41c4-4b02-91a7-fdd5d81f6f4b",
   "blenderkit.com/asset-gallery-detail/5fc3f23e-b5c0-4fdc-8cf8-e8b74f9a0d5f",
